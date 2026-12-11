@@ -1,0 +1,11 @@
+name: BuildSense webhook test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate a test workflow run
+        run: echo "BuildSense webhook test"
